@@ -1,0 +1,1 @@
+This repository documents usage of mainline U-Boot and mainline Linux.
