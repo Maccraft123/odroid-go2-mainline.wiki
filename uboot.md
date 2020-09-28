@@ -1,9 +1,13 @@
 # Das U-Boot bootloader
 
 It should work with aarch64-linux-gnu cross compiling toolchain
+
 You HAVE to add 64-bit BL31 arm trusted firmware
+
 PX30 and RK3326 are almost the same SoC
+
 UART debug port is ttyS2
+
 Flashing:
 
 ```
